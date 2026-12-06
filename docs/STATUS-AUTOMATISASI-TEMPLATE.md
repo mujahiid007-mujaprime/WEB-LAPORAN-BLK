@@ -7,7 +7,7 @@ Dari ZIP `KUMPULAN DAFTAR ISI LAPORAN.zip` ditemukan 36 file Word SK:
 - 9 SK Soft Skill
 - 9 SK Penyelenggaraan PBK Non Boarding
 
-Sembilan nama program yang tampak pada berkas:
+Daftar program yang direncanakan mencakup sembilan program berikut:
 
 1. Digital Marketing
 2. Menjahit Pakaian Sesuai Style
@@ -27,3 +27,8 @@ Placeholder yang terdeteksi pada dokumen:
 Informasi yang masih berupa teks tetap dan perlu dipetakan per template meliputi nomor SK, tanggal penetapan, tahun anggaran, nomor/tanggal DIPA, nama program/jurusan, tanggal mulai/selesai, JP, nama instruktur/narasumber, industri, materi, dan baris tabel lampiran.
 
 **Jangan melakukan penggantian massal berdasarkan kata generik sebelum template per program diverifikasi.** Contohnya, tanggal atau nomor SK pada satu dokumen belum tentu sama dengan dokumen SK lain dalam program yang sama. Pemetaan berikutnya harus mencakup empat jenis SK untuk setiap program, serta uji hasil DOCX agar tabel, margin, kop, tanda tangan, dan halaman tidak berubah.
+
+
+## Catatan pemeriksaan nama file SK
+
+Pada file sumber yang saat ini disertakan, setiap kategori SK memiliki 9 file, tetapi file Peracikan Minuman Kopi I dan versi revisinya sama-sama ada, sedangkan file SK Peracikan Minuman Kopi II tidak tampak sebagai file terpisah. Karena itu pembuat SK saat ini menampilkan program yang benar-benar tersedia dari template; Peracikan Minuman Kopi II belum dapat dipilih pada pembuat SK sampai file sumbernya diberikan. Template Daftar Nominatif dan pembuat dokumen lain tetap menyediakan kedua pilihan program kopi.

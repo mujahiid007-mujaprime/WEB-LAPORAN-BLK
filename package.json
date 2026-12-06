@@ -1,6 +1,6 @@
 {
-  "name": "blk-meulaboh-document-manager",
-  "version": "0.1.0",
+  "name": "blk-meulaboh-document-studio",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
