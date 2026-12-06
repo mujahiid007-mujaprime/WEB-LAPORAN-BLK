@@ -1,0 +1,254 @@
+[
+  {
+    "id": "tpl-01",
+    "name": "02 SK INSTRUKTUR PEMBUATAN ROTI DAN KUE II",
+    "type": "SK Instruktur",
+    "program": "Pembuatan Roti dan Kue II",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/02_SK INSTRUKTUR PEMBUATAN ROTI DAN KUE II.docx"
+  },
+  {
+    "id": "tpl-02",
+    "name": "06 SK INSTRUKTUR PENATA RAMBUT JUNIOR",
+    "type": "SK Instruktur",
+    "program": "Penata Rambut Junior",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/06_SK INSTRUKTUR PENATA RAMBUT JUNIOR.docx"
+  },
+  {
+    "id": "tpl-03",
+    "name": "2. SK INSTRUKTUR DIGITAL MARKETING",
+    "type": "SK Instruktur",
+    "program": "Digital Marketing",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR DIGITAL MARKETING.docx"
+  },
+  {
+    "id": "tpl-04",
+    "name": "2. SK INSTRUKTUR MENJAHIT PAKAIAN SESUAI STYLE",
+    "type": "SK Instruktur",
+    "program": "Menjahit Pakaian Sesuai Style",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR MENJAHIT PAKAIAN SESUAI STYLE.docx"
+  },
+  {
+    "id": "tpl-05",
+    "name": "2. SK INSTRUKTUR MENJAHIT PAKAIAN WANITA DEWASA",
+    "type": "SK Instruktur",
+    "program": "Menjahit Pakaian Wanita Dewasa",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR MENJAHIT PAKAIAN WANITA DEWASA.docx"
+  },
+  {
+    "id": "tpl-06",
+    "name": "2. SK INSTRUKTUR PEMBUATAN ROTI DAN KUE I",
+    "type": "SK Instruktur",
+    "program": "Pembuatan Roti dan Kue I",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR PEMBUATAN ROTI DAN KUE I.docx"
+  },
+  {
+    "id": "tpl-07",
+    "name": "2. SK INSTRUKTUR PERACIKAN MINUMAN KOPI I",
+    "type": "SK Instruktur",
+    "program": "Peracikan Minuman Kopi I",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR PERACIKAN MINUMAN KOPI I.docx"
+  },
+  {
+    "id": "tpl-08",
+    "name": "2. SK INSTRUKTUR PERACIKAN MINUMAN KOPI II",
+    "type": "SK Instruktur",
+    "program": "Peracikan Minuman Kopi II",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR PERACIKAN MINUMAN KOPI II.docx"
+  },
+  {
+    "id": "tpl-09",
+    "name": "2. SK INSTRUKTUR TEKNISI AC RESIDENSIAL",
+    "type": "SK Instruktur",
+    "program": "Teknisi AC Residensial",
+    "filePath": "11. SK INSTRUKTUR TENAGA KERJA/2. SK INSTRUKTUR TEKNISI AC RESIDENSIAL.docx"
+  },
+  {
+    "id": "tpl-10",
+    "name": "5. SK INDUSTRI DIGITAL MARKETING",
+    "type": "SK DUDI",
+    "program": "Digital Marketing",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI DIGITAL MARKETING.docx"
+  },
+  {
+    "id": "tpl-11",
+    "name": "5. SK INDUSTRI MENJAHIT PAKAIAN SESUAI STYLE",
+    "type": "SK DUDI",
+    "program": "Menjahit Pakaian Sesuai Style",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI MENJAHIT PAKAIAN SESUAI STYLE.docx"
+  },
+  {
+    "id": "tpl-12",
+    "name": "5. SK INDUSTRI MENJAHIT PAKAIAN WANITA DEWASA",
+    "type": "SK DUDI",
+    "program": "Menjahit Pakaian Wanita Dewasa",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI MENJAHIT PAKAIAN WANITA DEWASA.docx"
+  },
+  {
+    "id": "tpl-13",
+    "name": "5. SK INDUSTRI PEMBUATAN ROTI DAN KUE I",
+    "type": "SK DUDI",
+    "program": "Pembuatan Roti dan Kue I",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI PEMBUATAN ROTI DAN KUE I.docx"
+  },
+  {
+    "id": "tpl-14",
+    "name": "5. SK INDUSTRI PEMBUATAN ROTI DAN KUE II - Copy",
+    "type": "SK DUDI",
+    "program": "Pembuatan Roti dan Kue II",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI PEMBUATAN ROTI DAN KUE II - Copy.docx"
+  },
+  {
+    "id": "tpl-15",
+    "name": "5. SK INDUSTRI PENATA RAMBUT JUNIOR",
+    "type": "SK DUDI",
+    "program": "Penata Rambut Junior",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI PENATA RAMBUT JUNIOR .docx"
+  },
+  {
+    "id": "tpl-16",
+    "name": "5. SK INDUSTRI PERACIKAN MINUMAN KOPI I",
+    "type": "SK DUDI",
+    "program": "Peracikan Minuman Kopi I",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI PERACIKAN MINUMAN KOPI I.docx"
+  },
+  {
+    "id": "tpl-17",
+    "name": "5. SK INDUSTRI PERACIKAN MINUMAN KOPI II",
+    "type": "SK DUDI",
+    "program": "Peracikan Minuman Kopi II",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI PERACIKAN MINUMAN KOPI II.docx"
+  },
+  {
+    "id": "tpl-18",
+    "name": "5. SK INDUSTRI TEKNISI AC RESIDENSIAL",
+    "type": "SK DUDI",
+    "program": "Teknisi AC Residensial",
+    "filePath": "12. SK DUDI/5. SK INDUSTRI TEKNISI AC RESIDENSIAL.docx"
+  },
+  {
+    "id": "tpl-19",
+    "name": "03 SK SOFT SKILL PEMBUATAN ROTI DAN KUE II",
+    "type": "SK Soft Skill",
+    "program": "Pembuatan Roti dan Kue II",
+    "filePath": "13. SK SOFT SKILL/03_SK SOFT SKILL PEMBUATAN ROTI DAN KUE II.docx"
+  },
+  {
+    "id": "tpl-20",
+    "name": "07 SK SOFTSKILL PENATA RAMBUT JUNIOR",
+    "type": "SK Soft Skill",
+    "program": "Penata Rambut Junior",
+    "filePath": "13. SK SOFT SKILL/07_SK SOFTSKILL PENATA RAMBUT JUNIOR.docx"
+  },
+  {
+    "id": "tpl-21",
+    "name": "3. SK SOFTSKILL DIGITAL MARKETING",
+    "type": "SK Soft Skill",
+    "program": "Digital Marketing",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL DIGITAL MARKETING.docx"
+  },
+  {
+    "id": "tpl-22",
+    "name": "3. SK SOFTSKILL MENJAHIT PAKAIAN SESUAI STYLE",
+    "type": "SK Soft Skill",
+    "program": "Menjahit Pakaian Sesuai Style",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL MENJAHIT PAKAIAN SESUAI STYLE.docx"
+  },
+  {
+    "id": "tpl-23",
+    "name": "3. SK SOFTSKILL MENJAHIT PAKAIAN WANITA DEWASA",
+    "type": "SK Soft Skill",
+    "program": "Menjahit Pakaian Wanita Dewasa",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL MENJAHIT PAKAIAN WANITA DEWASA.docx"
+  },
+  {
+    "id": "tpl-24",
+    "name": "3. SK SOFTSKILL PEMBUATAN ROTI DAN KUE I",
+    "type": "SK Soft Skill",
+    "program": "Pembuatan Roti dan Kue I",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL PEMBUATAN ROTI DAN KUE I.docx"
+  },
+  {
+    "id": "tpl-25",
+    "name": "3. SK SOFTSKILL PERACIKAN MINUMAN KOPI I",
+    "type": "SK Soft Skill",
+    "program": "Peracikan Minuman Kopi I",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL PERACIKAN MINUMAN KOPI I.docx"
+  },
+  {
+    "id": "tpl-26",
+    "name": "3. SK SOFTSKILL PERACIKAN MINUMAN KOPI II",
+    "type": "SK Soft Skill",
+    "program": "Peracikan Minuman Kopi II",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL PERACIKAN MINUMAN KOPI II.docx"
+  },
+  {
+    "id": "tpl-27",
+    "name": "3. SK SOFTSKILL TEKNISI AC RESIDENSIAL",
+    "type": "SK Soft Skill",
+    "program": "Teknisi AC Residensial",
+    "filePath": "13. SK SOFT SKILL/3. SK SOFTSKILL TEKNISI AC RESIDENSIAL.docx"
+  },
+  {
+    "id": "tpl-28",
+    "name": "01 SK PENYELENGGARA PEMBUATAN ROTI DAN KUE II",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Pembuatan Roti dan Kue II",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/01_SK PENYELENGGARA PEMBUATAN ROTI DAN KUE II.docx"
+  },
+  {
+    "id": "tpl-29",
+    "name": "05 SK PENYELENGGARA PENATA RAMBUT JUNIOR",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Penata Rambut Junior",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/05_SK PENYELENGGARA PENATA RAMBUT JUNIOR.docx"
+  },
+  {
+    "id": "tpl-30",
+    "name": "1. SK PENYELENGGARA DIGITAL MARKETING",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Digital Marketing",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA DIGITAL MARKETING.docx"
+  },
+  {
+    "id": "tpl-31",
+    "name": "1. SK PENYELENGGARA MENJAHIT PAKAIAN SESUAI STYLE",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Menjahit Pakaian Sesuai Style",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA MENJAHIT PAKAIAN SESUAI STYLE.docx"
+  },
+  {
+    "id": "tpl-32",
+    "name": "1. SK PENYELENGGARA MENJAHIT PAKAIAN WANITA DEWASA",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Menjahit Pakaian Wanita Dewasa",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA MENJAHIT PAKAIAN WANITA DEWASA.docx"
+  },
+  {
+    "id": "tpl-33",
+    "name": "1. SK PENYELENGGARA PEMBUATAN ROTI DAN KUE I",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Pembuatan Roti dan Kue I",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA PEMBUATAN ROTI DAN KUE I.docx"
+  },
+  {
+    "id": "tpl-34",
+    "name": "1. SK PENYELENGGARA PERACIKAN MINUMAN KOPI I",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Peracikan Minuman Kopi I",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA PERACIKAN MINUMAN KOPI I.docx"
+  },
+  {
+    "id": "tpl-35",
+    "name": "1. SK PENYELENGGARA PERACIKAN MINUMAN KOPI II",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Peracikan Minuman Kopi II",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA PERACIKAN MINUMAN KOPI II.docx"
+  },
+  {
+    "id": "tpl-36",
+    "name": "1. SK PENYELENGGARA TEKNISI AC RESIDENSIAL",
+    "type": "SK Penyelenggaraan PBK Non Boarding",
+    "program": "Teknisi AC Residensial",
+    "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA TEKNISI AC RESIDENSIAL.docx"
+  }
+]

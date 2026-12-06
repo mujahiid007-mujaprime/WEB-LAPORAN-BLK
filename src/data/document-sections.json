@@ -1,0 +1,224 @@
+[
+  {
+    "title": "",
+    "items": [
+      {
+        "slug": "daftar-isi",
+        "title": "Daftar Isi",
+        "kind": "document"
+      },
+      {
+        "slug": "kata-pengantar",
+        "title": "Kata Pengantar",
+        "kind": "document"
+      },
+      {
+        "title": "BAB I PENDAHULUAN",
+        "kind": "heading",
+        "children": [
+          {
+            "slug": "latar-belakang",
+            "title": "A. LATAR BELAKANG",
+            "kind": "document"
+          },
+          {
+            "slug": "maksud-tujuan",
+            "title": "B. MAKSUD DAN TUJUAN",
+            "kind": "document"
+          },
+          {
+            "slug": "dasar-pelaksanaan",
+            "title": "C. DASAR PELAKSANAAN",
+            "kind": "document"
+          },
+          {
+            "slug": "sk-pengelola-satker",
+            "title": "D. SK PENGELOLA SATKER",
+            "kind": "document"
+          }
+        ]
+      },
+      {
+        "title": "BAB II PELAKSANAAN",
+        "kind": "heading",
+        "children": [
+          {
+            "slug": "persiapan",
+            "title": "A. PERSIAPAN",
+            "kind": "document"
+          },
+          {
+            "slug": "pelaksanaan",
+            "title": "B. PELAKSANAAN",
+            "kind": "document"
+          }
+        ]
+      },
+      {
+        "slug": "bab-iii-penutup",
+        "title": "BAB III PENUTUP",
+        "kind": "document"
+      }
+    ]
+  },
+  {
+    "title": "LAMPIRAN",
+    "items": [
+      {
+        "slug": "brosur-informasi-pbk",
+        "title": "BROSUR INFORMASI PELATIHAN BERBASIS KOMPETENSI",
+        "kind": "document"
+      },
+      {
+        "slug": "sk-tim-rekrutmen",
+        "title": "SK PENETAPAN/PENGANGKATAN TIM REKRUTMEN",
+        "kind": "document"
+      },
+      {
+        "slug": "jadwal-rekrutmen",
+        "title": "JADWAL REKRUTMEN CALON PESERTA PBK",
+        "kind": "document"
+      },
+      {
+        "slug": "daftar-hadir-rekrutmen",
+        "title": "DAFTAR HADIR REKRUTMEN",
+        "kind": "document"
+      },
+      {
+        "slug": "formulir-tes-tertulis",
+        "title": "FORMULIR HASIL TES TERTULIS",
+        "kind": "document"
+      },
+      {
+        "slug": "formulir-wawancara",
+        "title": "FORMULIR HASIL WAWANCARA",
+        "kind": "document"
+      },
+      {
+        "slug": "laporan-rekrutmen",
+        "title": "LAPORAN REKRUTMEN",
+        "kind": "document"
+      },
+      {
+        "slug": "pengumuman-lulus-peserta",
+        "title": "PENGUMUMAN LULUS PESERTA PELATIHAN BERBASIS KOMPETENSI",
+        "kind": "document"
+      },
+      {
+        "slug": "daftar-nominatif-peserta",
+        "title": "DAFTAR NOMINATIF PESERTA",
+        "kind": "document"
+      },
+      {
+        "slug": "sk-instruktur",
+        "title": "SK INSTRUKTUR/TENAGA PENGAJAR",
+        "kind": "document"
+      },
+      {
+        "slug": "sk-dudi",
+        "title": "SK DUDI",
+        "kind": "document"
+      },
+      {
+        "slug": "sk-soft-skill",
+        "title": "SK SOFT SKILL",
+        "kind": "document"
+      },
+      {
+        "slug": "sk-penyelenggaraan",
+        "title": "SK PENYELENGGARAAN PBK NON BOARDING",
+        "kind": "document"
+      },
+      {
+        "slug": "sertifikat-persyaratan-instruktur",
+        "title": "SERTIFIKAT INSTRUKTUR DAN PERSYARATAN INSTRUKTUR",
+        "kind": "document"
+      },
+      {
+        "slug": "jadwal-pelatihan",
+        "title": "JADWAL PELATIHAN BERBASIS KOMPETENSI",
+        "kind": "document"
+      },
+      {
+        "slug": "surat-undangan-dudi",
+        "title": "SURAT UNDANGAN DUDI",
+        "kind": "document"
+      },
+      {
+        "slug": "surat-balasan-dudi",
+        "title": "SURAT BALASAN DUDI",
+        "kind": "document"
+      },
+      {
+        "slug": "surat-undangan-soft-skill",
+        "title": "SURAT UNDANGAN SOFT SKILL",
+        "kind": "document"
+      },
+      {
+        "slug": "surat-balasan-soft-skill",
+        "title": "SURAT BALASAN SOFT SKILL",
+        "kind": "document"
+      },
+      {
+        "slug": "materi-dudi",
+        "title": "MATERI DUDI",
+        "kind": "document"
+      },
+      {
+        "slug": "materi-soft-skill",
+        "title": "MATERI SOFT SKILL",
+        "kind": "document"
+      },
+      {
+        "slug": "kurikulum",
+        "title": "KURIKULUM",
+        "kind": "document"
+      },
+      {
+        "slug": "daftar-hadir-instruktur-dudi-soft-skill",
+        "title": "DAFTAR HADIR INSTRUKTUR, DUDI DAN SOFT SKILL",
+        "kind": "document"
+      },
+      {
+        "slug": "daftar-hadir-peserta",
+        "title": "DAFTAR HADIR PESERTA",
+        "kind": "document"
+      },
+      {
+        "slug": "tanda-terima-konsumsi",
+        "title": "TANDA TERIMA KONSUMSI PESERTA",
+        "kind": "document"
+      },
+      {
+        "slug": "bon-permintaan-bahan",
+        "title": "BON PERMINTAAN BAHAN PELATIHAN PBK",
+        "kind": "document"
+      },
+      {
+        "slug": "daftar-pemakaian-bahan",
+        "title": "DAFTAR PEMAKAIAN BAHAN PBK",
+        "kind": "document"
+      },
+      {
+        "slug": "tanda-terima-modul",
+        "title": "TANDA TERIMA MODUL",
+        "kind": "document"
+      },
+      {
+        "slug": "tanda-terima-pakaian-kerja",
+        "title": "TANDA TERIMA PAKAIAN KERJA",
+        "kind": "document"
+      },
+      {
+        "slug": "tanda-terima-uang-transport",
+        "title": "TANDA TERIMA UANG TRANSPORT",
+        "kind": "document"
+      },
+      {
+        "slug": "sertifikat-peserta",
+        "title": "SERTIFIKAT PESERTA DARI UPTD BLK MEULABOH",
+        "kind": "document"
+      }
+    ]
+  }
+]
