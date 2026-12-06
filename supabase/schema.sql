@@ -10,7 +10,7 @@ create table if not exists public.profiles (
 );
 
 create or replace function public.handle_new_user()
-returns trigger language plpgsql security definer set search_path = public as $$
+returns trigger language plpgsql security definer set search_path = public, pg_temp as $$
 begin
   insert into public.profiles (id, full_name, role)
   values (new.id, coalesce(new.raw_user_meta_data->>'full_name','Pengguna BLK'), 'staff')
@@ -18,6 +18,8 @@ begin
   return new;
 end;
 $$;
+
+revoke all on function public.handle_new_user() from public, anon, authenticated;
 
 drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created after insert on auth.users
@@ -27,7 +29,7 @@ create table if not exists public.annual_settings (
   year integer primary key,
   dipa_number text,
   dipa_date date,
-  institution_name text not null default 'UPTD BLK Meulaboh Kabupaten Aceh Barat',
+  institution_name text not null default 'BLK Meulaboh Kabupaten Aceh Barat',
   notes text,
   updated_at timestamptz not null default now(),
   updated_by uuid references auth.users(id)
@@ -164,7 +166,7 @@ insert into public.document_catalog (slug,title,group_name,sort_order) values
   ('tanda-terima-modul','TANDA TERIMA MODUL','LAMPIRAN',37),
   ('tanda-terima-pakaian-kerja','TANDA TERIMA PAKAIAN KERJA','LAMPIRAN',38),
   ('tanda-terima-uang-transport','TANDA TERIMA UANG TRANSPORT','LAMPIRAN',39),
-  ('sertifikat-peserta','SERTIFIKAT PESERTA DARI UPTD BLK MEULABOH','LAMPIRAN',40)
+  ('sertifikat-peserta','SERTIFIKAT PESERTA DARI BLK MEULABOH','LAMPIRAN',40)
 on conflict (slug) do update set title=excluded.title, group_name=excluded.group_name, sort_order=excluded.sort_order;
 
 -- RLS: semua pengguna yang berhasil login berada dalam ruang kerja BLK yang sama.
@@ -208,3 +210,42 @@ create policy "authenticated delete BLK files" on storage.objects for delete to 
 
 -- Setelah akun pertama dibuat melalui Authentication > Users, jadikan admin dengan query:
 -- update public.profiles set role='admin' where id=(select id from auth.users where email='EMAIL_LOGIN_ANDA');
+
+
+-- Hak akses Data API: hanya pengguna yang sudah login.
+grant usage on schema public to authenticated;
+grant select on public.profiles to authenticated;
+grant select, insert, update, delete on
+  public.annual_settings,
+  public.training_programs,
+  public.monthly_reports,
+  public.report_trainings,
+  public.report_documents,
+  public.participants
+  to authenticated;
+grant select on public.document_catalog to authenticated;
+
+-- Storage bucket privat untuk berkas lampiran laporan.
+-- Kebijakan hanya mengizinkan pengguna yang sudah login.
+drop policy if exists "authenticated read BLK files" on storage.objects;
+create policy "authenticated read BLK files"
+  on storage.objects for select to authenticated
+  using (bucket_id = 'blk-report-files');
+drop policy if exists "authenticated upload BLK files" on storage.objects;
+create policy "authenticated upload BLK files"
+  on storage.objects for insert to authenticated
+  with check (bucket_id = 'blk-report-files');
+drop policy if exists "authenticated update BLK files" on storage.objects;
+create policy "authenticated update BLK files"
+  on storage.objects for update to authenticated
+  using (bucket_id = 'blk-report-files')
+  with check (bucket_id = 'blk-report-files');
+drop policy if exists "authenticated delete BLK files" on storage.objects;
+create policy "authenticated delete BLK files"
+  on storage.objects for delete to authenticated
+  using (bucket_id = 'blk-report-files');
+
+-- Pada project aktif, bucket dibuat dengan SQL:
+insert into storage.buckets (id, name, public)
+values ('blk-report-files','blk-report-files',false)
+on conflict (id) do nothing;
