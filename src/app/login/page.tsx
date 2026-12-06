@@ -28,7 +28,7 @@ export default function LoginPage() {
     <section className="login-hero">
       <div className="brand"><div className="brand-mark">BLK</div><div><div className="brand-title">KUMPULAN DOKUMEN LAPORAN</div><div className="brand-sub">BLK MEULABOH · BY MUJAHIDIN</div></div></div>
       <div><div className="eyebrow" style={{color:"#d7bd83"}}>DOCUMENT WORKSPACE</div><h1>Semua laporan, tersusun dalam satu tempat.</h1><p>Kelola laporan bulanan, paket pelatihan, daftar isi, dan template dokumen BLK Meulaboh dengan alur yang lebih rapi.</p></div>
-      <div style={{fontSize:11,color:"#a9c1b6"}}>UPTD BLK Meulaboh Kabupaten Aceh Barat</div>
+      <div style={{fontSize:11,color:"#a9c1b6"}}>BLK Meulaboh Kabupaten Aceh Barat</div>
     </section>
     <section className="login-form-wrap"><form className="login-form" onSubmit={handleLogin}>
       <div className="stat-icon" style={{width:46,height:46,marginBottom:20}}><LockKeyhole size={20}/></div>

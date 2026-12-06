@@ -19,7 +19,7 @@ export default function AppShell({children,email}:{children:ReactNode;email:stri
       <div className="brand"><div className="brand-mark">BLK</div><div><div className="brand-title">KUMPULAN DOKUMEN</div><div className="brand-sub">LAPORAN BLK MEULABOH</div></div></div>
       <div><div className="nav-label">MENU UTAMA</div><nav className="nav-list">{links.map(item=>{const Icon=item.icon;const active=pathname===item.href || (item.href!=="/dashboard"&&pathname.startsWith(item.href));return <Link key={item.href} className={`nav-link ${active?"active":""}`} href={item.href}><Icon size={17}/>{item.label}</Link>})}</nav></div>
       <div><div className="nav-label">ARSIP</div><nav className="nav-list"><Link className={`nav-link ${pathname.includes("/laporan/")?"active":""}`} href="/dashboard"><FolderOpen size={17}/>Paket Laporan</Link><Link className="nav-link" href="/dashboard"><CalendarDays size={17}/>Laporan Bulanan</Link></nav></div>
-      <div className="sidebar-foot">Sistem pengelolaan dokumen<br/>UPTD BLK Meulaboh<br/><span style={{color:"#e4c37c"}}>BY MUJAHIDIN</span></div>
+      <div className="sidebar-foot">Sistem pengelolaan dokumen<br/>BLK Meulaboh<br/><span style={{color:"#e4c37c"}}>BY MUJAHIDIN</span></div>
     </aside>
     <div className="main-area"><header className="topbar"><div className="topbar-title">Ruang Kerja Dokumen</div><div className="topbar-right"><span style={{fontSize:11,color:"var(--muted)"}}>{email}</span><div className="avatar">{initial}</div><button className="btn btn-light" onClick={signOut} title="Keluar"><LogOut size={14}/>Keluar</button></div></header>{children}</div>
   </div>;

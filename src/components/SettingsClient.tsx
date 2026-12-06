@@ -5,7 +5,7 @@ import { Save, Settings2 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
 type Annual={year:number;dipa_number:string|null;dipa_date:string|null;institution_name:string;notes:string|null};
-export default function SettingsClient(){const supabase=createClient();const [year,setYear]=useState(new Date().getFullYear());const [dipa,setDipa]=useState("");const [date,setDate]=useState("");const [institution,setInstitution]=useState("UPTD BLK Meulaboh Kabupaten Aceh Barat");const [notes,setNotes]=useState("");const [rows,setRows]=useState<Annual[]>([]);const [message,setMessage]=useState("");const [error,setError]=useState("");const [saving,setSaving]=useState(false);
+export default function SettingsClient(){const supabase=createClient();const [year,setYear]=useState(new Date().getFullYear());const [dipa,setDipa]=useState("");const [date,setDate]=useState("");const [institution,setInstitution]=useState("BLK Meulaboh Kabupaten Aceh Barat");const [notes,setNotes]=useState("");const [rows,setRows]=useState<Annual[]>([]);const [message,setMessage]=useState("");const [error,setError]=useState("");const [saving,setSaving]=useState(false);
  async function load(){if(!supabase)return;const {data}=await supabase.from("annual_settings").select("*").order("year",{ascending:false});setRows((data??[]) as Annual[]);}
  useEffect(()=>{load();},[]);
  function choose(r:Annual){setYear(r.year);setDipa(r.dipa_number??"");setDate(r.dipa_date??"");setInstitution(r.institution_name);setNotes(r.notes??"");setMessage("");setError("");}
