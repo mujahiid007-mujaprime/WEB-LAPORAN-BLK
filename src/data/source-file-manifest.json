@@ -1,0 +1,38 @@
+[
+  {
+    "id": "xlsx-01",
+    "name": "ABSEN INSTRUKTUR MENJAHIT PAKAIAN SESUAI STYLE",
+    "type": "Template Excel",
+    "filePath": "24. DAFTAR HADIR INSTRUKTUR, DUDI DAN SOFT SKILL/ABSEN INSTRUKTUR MENJAHIT PAKAIAN SESUAI STYLE.xlsx"
+  },
+  {
+    "id": "xlsx-02",
+    "name": "ABSEN INSTRUKTUR PENATA RAMBUT JUNIOR",
+    "type": "Template Excel",
+    "filePath": "24. DAFTAR HADIR INSTRUKTUR, DUDI DAN SOFT SKILL/ABSEN INSTRUKTUR PENATA RAMBUT JUNIOR.xlsx"
+  },
+  {
+    "id": "xlsx-03",
+    "name": "ABSEN INSTRUKTUR PERACIKAN MUNUMAN KOPI I ",
+    "type": "Template Excel",
+    "filePath": "24. DAFTAR HADIR INSTRUKTUR, DUDI DAN SOFT SKILL/ABSEN INSTRUKTUR PERACIKAN MUNUMAN KOPI I .xlsx"
+  },
+  {
+    "id": "xlsx-04",
+    "name": "ABSEN INSTRUKTUR PERACIKAN MUNUMAN KOPI II ",
+    "type": "Template Excel",
+    "filePath": "24. DAFTAR HADIR INSTRUKTUR, DUDI DAN SOFT SKILL/ABSEN INSTRUKTUR PERACIKAN MUNUMAN KOPI II .xlsx"
+  },
+  {
+    "id": "xlsx-05",
+    "name": "ABSEN HARIAN PELATIHAN DIGITAL MARKETING",
+    "type": "Template Excel",
+    "filePath": "25. DAFTAR HADIR PESERTA/ABSEN HARIAN PELATIHAN DIGITAL MARKETING.xlsx"
+  },
+  {
+    "id": "xlsx-06",
+    "name": "ABSEN HARIAN KONSUMSI PESERTA.",
+    "type": "Template Excel",
+    "filePath": "26. TANDA TERIMA KONSUMSI PESERTA/ABSEN HARIAN KONSUMSI PESERTA..xlsx"
+  }
+]

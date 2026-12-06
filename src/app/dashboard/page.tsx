@@ -1,2 +1,2 @@
-import DashboardClient from "@/components/DashboardClient";
-export default function DashboardPage(){ return <DashboardClient/>; }
+import DocumentStudio from "@/components/DocumentStudio";
+export default function DashboardPage() { return <DocumentStudio />; }

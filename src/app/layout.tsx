@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Kumpulan Dokumen Laporan BLK Meulaboh",
-  description: "Sistem penyusunan dan pengelolaan laporan bulanan BLK Meulaboh by Mujahidin.",
+  description: "Pusat pembuat dokumen BLK Meulaboh by Mujahidin.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

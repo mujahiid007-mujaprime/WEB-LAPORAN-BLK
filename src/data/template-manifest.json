@@ -250,5 +250,12 @@
     "type": "SK Penyelenggaraan PBK Non Boarding",
     "program": "Teknisi AC Residensial",
     "filePath": "14. SK PENYELENGGARAAN PBK NON BOARDING/1. SK PENYELENGGARA TEKNISI AC RESIDENSIAL.docx"
+  },
+  {
+    "id": "tpl-nominatif-01",
+    "name": "Template Data Peserta Landscape",
+    "type": "Daftar Nominatif Peserta",
+    "program": "Semua program pelatihan",
+    "filePath": "10. DAFTAR NOMINATIF PESERTA/Template_Data_Peserta_Landscape.docx"
   }
 ]
